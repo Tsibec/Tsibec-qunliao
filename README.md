@@ -8,7 +8,7 @@
 
 **在线演示：**[chat.tsibec.com](https://chat.tsibec.com/)，全是示例数据，不会真的发给任何 AI。
 
-> **主要在 macOS 上用。** Windows 已做适配，自动测试通过，但还没有真人在 Windows 上完整用过，遇到问题欢迎[提 Issue](https://github.com/czynk5tcn2-afk/Tsibec-qunliao/issues/new/choose)。详见下面的「系统支持」。
+> **主要在 macOS 上用。** Windows 已做适配，自动测试通过，但还没有真人在 Windows 上完整用过，遇到问题欢迎[提 Issue](https://github.com/Tsibec/Tsibec-qunliao/issues/new/choose)。详见下面的「系统支持」。
 
 ## 能做什么
 
@@ -28,7 +28,7 @@
 需要 macOS 或 Windows 10/11，以及 [Node.js](https://nodejs.org/) 22.19 以上。
 
 ```bash
-git clone https://github.com/czynk5tcn2-afk/Tsibec-qunliao.git
+git clone https://github.com/Tsibec/Tsibec-qunliao.git
 cd Tsibec-qunliao
 npm ci
 npm start
@@ -76,7 +76,7 @@ zsh launcher/install-autostart.sh
 | 「在终端里打开登录」 | ✅ 打开「终端」 | 打开一个命令行窗口 |
 | 系统通知 | ✅ | 没有，网页内提示照常 |
 
-在 Windows 上碰到问题，请截一张设置里「通道」页或「先接上一个 AI」卡片的图（会写出找到的是哪个程序、怎么启动的），连同报错原文一起[提 Issue](https://github.com/czynk5tcn2-afk/Tsibec-qunliao/issues/new/choose)。Linux 没专门适配，自动测试也在 Linux 上跑，大体和 Mac 的命令行用法一样。
+在 Windows 上碰到问题，请截一张设置里「通道」页或「先接上一个 AI」卡片的图（会写出找到的是哪个程序、怎么启动的），连同报错原文一起[提 Issue](https://github.com/Tsibec/Tsibec-qunliao/issues/new/choose)。Linux 没专门适配，自动测试也在 Linux 上跑，大体和 Mac 的命令行用法一样。
 
 ## 安全和隐私
 

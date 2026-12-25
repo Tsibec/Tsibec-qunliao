@@ -8,7 +8,7 @@ Run an "AI group chat" on your own computer: put ChatGPT (Codex), Claude, Gemini
 
 **Live demo:** [chat.tsibec.com](https://chat.tsibec.com/). Everything is sample data and nothing is sent to any AI. The online demo follows your browser language; the app you run locally has a Chinese interface.
 
-> **Built mainly for macOS.** Windows is supported and passes the automated tests, but no one has used it end to end on a real Windows machine yet. If something breaks, please [open an issue](https://github.com/czynk5tcn2-afk/Tsibec-qunliao/issues/new/choose). See "Platform support" below.
+> **Built mainly for macOS.** Windows is supported and passes the automated tests, but no one has used it end to end on a real Windows machine yet. If something breaks, please [open an issue](https://github.com/Tsibec/Tsibec-qunliao/issues/new/choose). See "Platform support" below.
 
 ## What it does
 
@@ -28,7 +28,7 @@ Run an "AI group chat" on your own computer: put ChatGPT (Codex), Claude, Gemini
 You need macOS or Windows 10/11 and [Node.js](https://nodejs.org/) 22.19 or later.
 
 ```bash
-git clone https://github.com/czynk5tcn2-afk/Tsibec-qunliao.git
+git clone https://github.com/Tsibec/Tsibec-qunliao.git
 cd Tsibec-qunliao
 npm ci
 npm start
@@ -76,7 +76,7 @@ Developed and used daily on macOS. The Windows port is written, and GitHub's aut
 | "Open login in a terminal" | ✅ opens Terminal | opens a command prompt window |
 | System notifications | ✅ | none; in-page notices still work |
 
-If you hit a problem on Windows, please take a screenshot of the Channels page in Settings or of the "Connect an AI first" card (it shows which program was found and how it was started) and [open an issue](https://github.com/czynk5tcn2-afk/Tsibec-qunliao/issues/new/choose) with the exact error text. Linux isn't specifically supported. The automated tests also run on Linux, and command-line use is broadly the same as on a Mac.
+If you hit a problem on Windows, please take a screenshot of the Channels page in Settings or of the "Connect an AI first" card (it shows which program was found and how it was started) and [open an issue](https://github.com/Tsibec/Tsibec-qunliao/issues/new/choose) with the exact error text. Linux isn't specifically supported. The automated tests also run on Linux, and command-line use is broadly the same as on a Mac.
 
 ## Security and privacy
 

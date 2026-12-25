@@ -816,7 +816,7 @@ function App() {
   return (
     <MotionConfig reducedMotion="user">
       {demoOnly && (
-        <a className="demo-only-bar" href="https://github.com/czynk5tcn2-afk/Tsibec-qunliao" target="_blank" rel="noopener">
+        <a className="demo-only-bar" href="https://github.com/Tsibec/Tsibec-qunliao" target="_blank" rel="noopener">
           <span className="demo-only-long">{T('这是在线演示，内容都是示例，不会发给任何 AI。', 'This is an online demo with sample content. Nothing is sent to any AI.')}</span><span className="demo-only-short">{T('在线演示，内容是示例。', 'Demo with sample content.')}</span><b>{T('想自己用，去 GitHub 下载', 'Get your own on GitHub')}</b>
         </a>
       )}
